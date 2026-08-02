@@ -1,31 +1,25 @@
-# EDUSNAKE 
+# EduSnake
 
-## Overview
-EDUSNAKE is an educational snake game developed using Python and Pygame. The game combines interactive gameplay with learning modules to make programming concepts engaging and enjoyable.
+## Description
+EduSnake is an interactive Python-based educational snake game developed using Pygame. It helps users improve programming knowledge while playing.
 
 ## Features
-- Educational snake gameplay
-- Interactive quiz modules
+- Snake gameplay
+- Jumbled Words
+- Bug Hunter
+- Syntax Painting
 - Multiple difficulty levels
-- Score tracking
 - Leaderboard
-- User-friendly interface
 
 ## Technologies Used
 - Python
 - Pygame
 
-## Purpose
-The objective of this project is to provide an engaging learning experience by combining education with gaming.
-
-## Future Enhancements
-- More learning modules
-- Improved user interface
-- Additional game levels
-- Performance improvements
+## How to Run
+1. Clone the repository
+2. Install pygame
+3. Run main.py
 
 ## Author
-**Sruthilaya**
-B.Sc. Computer Technology Graduate
-
+Sruthilaya G
 
