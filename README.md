@@ -20,6 +20,23 @@ EduSnake is an interactive Python-based educational snake game developed using P
 2. Install pygame
 3. Run main.py
 
+## Screenshots
+
+### Home Screen
+![Home](screenshots/home.png.jpeg)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png.jpeg)
+
+### Bug Hunter
+![Bug Hunter](screenshots/bughunter.png.jpeg)
+
+### Jumbled Words
+![Jumbled Words](screenshots/jumbled words.png.jpeg)
+
+### Syntax Painter
+![Syntax Painter](screenshots/syntax painter.png.jpeg)
+
 ## Author
 Sruthilaya G
 
