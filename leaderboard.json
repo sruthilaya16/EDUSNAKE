@@ -1,0 +1,49 @@
+{
+    "classic": [],
+    "bug_hunter": [
+        {
+            "name": "sruthi",
+            "score": 1220,
+            "date": "27 Mar 2026"
+        },
+        {
+            "name": "sruthi",
+            "score": 690,
+            "date": "26 Mar 2026"
+        },
+        {
+            "name": "harini",
+            "score": 370,
+            "date": "26 Mar 2026"
+        },
+        {
+            "name": "sanjana",
+            "score": 0,
+            "date": "26 Mar 2026"
+        },
+        {
+            "name": "kaavya",
+            "score": 0,
+            "date": "26 Mar 2026"
+        }
+    ],
+    "word_wizard": [
+        {
+            "name": "sruthi",
+            "score": 0,
+            "date": "23 Mar 2026"
+        }
+    ],
+    "syntax_painter": [
+        {
+            "name": "sanjana",
+            "score": 188,
+            "date": "28 Mar 2026"
+        },
+        {
+            "name": "sruthi",
+            "score": 188,
+            "date": "28 Mar 2026"
+        }
+    ]
+}

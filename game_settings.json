@@ -1,0 +1,17 @@
+{
+    "difficulty": "easy",
+    "snake_speed": 5,
+    "initial_length": 3,
+    "pause_on_new_word": true,
+    "show_hints": true,
+    "music_volume": 0.02,
+    "sound_effects_volume": 0.62,
+    "mute": false,
+    "show_grid": true,
+    "grid_opacity": 0,
+    "animation_speed": 1.0,
+    "show_fps": true,
+    "auto_advance": true,
+    "show_explanations": true,
+    "practice_mode": true
+}
